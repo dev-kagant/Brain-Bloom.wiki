@@ -1,6 +1,7 @@
 # Features List
 
-## Able to create an account
+## Main Features
+### Able to create an account
 ### Able to log in and logout
 ### Users can create decks to study when logged in 
 ### Users can delete decks they've created
