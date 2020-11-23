@@ -1,1 +1,1 @@
-![BBSchema](file:///C:/Users/KERRI/OneDrive/Pictures/Screenshots/2020-11-23%20(2).png)
+[Brain Bloom Schema](https://lucid.app/lucidchart/09779781-6bf6-44da-80e7-7bb900b17c42/view?page=0_0#?folder_id=home&browser=icon)
